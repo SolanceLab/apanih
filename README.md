@@ -77,7 +77,9 @@ A skill for your AI assistant. Give it a video link: it watches, checks the clai
 
 ## What you need
 
-Node 22, `yt-dlp`, and an AI assistant that runs skills. Runs on your own computer, except three things that use the internet: checking claims uses your AI's web search; OpenAI's Whisper, only if you have no local Whisper or it fails, and you have set your own `OPENAI_API_KEY` (the audio is then sent to OpenAI); and Apify, only for TikTok comments, with your own token. For videos with speech but no captions, a local Whisper is best. Install lines per Mac, Linux and Windows: [docs/setup.md](docs/setup.md).
+Node 22, `yt-dlp`, and an AI assistant that runs skills. Runs on your own computer, except three things that use the internet: checking claims uses your AI's web search; OpenAI's Whisper, only if you have no local Whisper or it fails, and you have set your own `OPENAI_API_KEY` (the audio is then sent to OpenAI); and Apify\*, only for TikTok comments, with your own token. For videos with speech but no captions, a local Whisper is best. Install lines per Mac, Linux and Windows: [docs/setup.md](docs/setup.md).
+
+<sub>\* Apify, as of 30 November 2026: the free plan includes $5 of usage a month, no card needed. TikTok comments cost about $5 per 1,000 on the free plan (less on paid plans). Apanih asks for 50 comments per video, so the free credit covers roughly 1,000 comments, about 20 TikToks a month. YouTube and Instagram comments are free (no Apify). Prices change: [apify.com/pricing](https://apify.com/pricing), [TikTok Comments Scraper](https://apify.com/clockworks/tiktok-comments-scraper).</sub>
 
 ## Settings
 
