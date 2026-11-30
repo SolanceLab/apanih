@@ -117,12 +117,18 @@ The pinned engine does the downloading, so use Apanih on links you would open yo
 
 ## What we measured
 
-Our own measurements, on small samples. Dollars mean the AI's tokens at Claude's prices, plus any paid download service.
+**Apanih uses about half the AI tokens of our old setup, and 5–7× fewer when it reads words before frames.**
 
-- **A newer engine costs you less.** On 5 videos, our old setup (v0.7.1 fork + Apify) used 163,378 AI tokens per usable result; the engine Apanih runs on (0.12.0) used 88,055. In dollars: $0.72 ($0.24 of it download fees) vs $0.27 ($0).
-- **Words first beats every frame.** Reading the transcript and on-screen text first used about 5,000–7,000 tokens per video instead of about 35,000, with the same verdict on 4 of 5 videos. On 4 useful videos it cost $0.14 instead of $0.39 and gave the same act-or-skip decision 4 of 4.
-- **Set the language first.** On 1 Indonesian video, the transcript went from 22% to 100% of its key phrases.
-- **The skill starts at the right time.** 20 of 20 requests: it started on the 10 that should start it and stayed quiet on the 10 that should not.
+| What we compared | Instead of | Apanih | Sample |
+|---|---|---|---|
+| AI tokens per usable result (the engine Apanih runs on vs our old v0.7.1 fork + Apify) | 163,378 | **88,055** | 5 videos |
+| Dollars per usable result, same test | $0.72 ($0.24 download fees) | **$0.27** ($0 fees) | 5 videos |
+| Tokens per video: words first vs every frame | ~35,000 | **~5,000–7,000**, same verdict 4 of 5 | 5 videos |
+| Dollars on useful videos, words first | $0.39 | **$0.14**, same decision 4 of 4 | 4 videos |
+| Indonesian transcript, language set first | 22% | **100%** | 1 video |
+| The skill starts at the right time | — | **20 of 20** | 20 requests |
+
+*Our own measurements, on small samples. Dollars = the AI's tokens at Claude's prices, plus any paid download service.*
 
 Benchmark: SolanceLab/apanih-benchmark (to be published).
 
