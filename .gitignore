@@ -1,0 +1,8 @@
+node_modules/
+runs/
+*.mp4
+*.webm
+plugin/evals/results/
+LESSONS.md
+DEVLOG.md
+DECISIONS.md

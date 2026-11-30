@@ -1,0 +1,149 @@
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/banner-dark.svg">
+  <img src="docs/banner-light.svg" width="100%" alt="Apanih: what's this? what's true? Watch, check, fit, keep.">
+</picture>
+
+[Quick start](#quick-start) • [What's inside](#what-it-is) • [What we measured](#what-we-measured) • [Support us](https://ko-fi.com/houseofsolance)
+
+[![Tests](https://img.shields.io/github/actions/workflow/status/SolanceLab/apanih/test.yml?branch=main&label=tests)](https://github.com/SolanceLab/apanih/actions/workflows/test.yml)
+[![Release](https://img.shields.io/github/v/release/SolanceLab/apanih?label=release&color=b5893a)](https://github.com/SolanceLab/apanih/releases/latest)
+[![Licence](https://img.shields.io/badge/licence-PolyForm%20Noncommercial-1c2742)](LICENSE.md)
+[![Claude Code](https://img.shields.io/badge/Claude%20Code-plugin-56607c)](#quick-start)
+[![Codex](https://img.shields.io/badge/Codex-plugin-56607c)](#quick-start)
+[![Antigravity](https://img.shields.io/badge/Antigravity-plugin-56607c)](#quick-start)
+[![macOS](https://img.shields.io/badge/macOS-tested-56607c?logo=apple&logoColor=white)](#what-you-need)
+[![Linux](https://img.shields.io/badge/Linux-tested%20in%20CI-56607c?logo=linux&logoColor=white)](https://github.com/SolanceLab/apanih/actions/workflows/test.yml)
+[![Windows](https://img.shields.io/badge/Windows-untested-9aa0a6?logo=windows&logoColor=white)](https://github.com/SolanceLab/apanih/issues)
+
+</div>
+
+Made by House of Solance · free for noncommercial use · credit required
+
+Stumbled upon an informative video you want to bring to your AI? Paste a video link — Apanih tells you what it says, what's actually true, and what it means for you.
+
+**Built on [mcp-video-analyzer](https://github.com/guimatheus92/mcp-video-analyzer) by guimatheus92 (MIT).** The video unpacking (download, transcript, frames, on-screen text) is his engine, installed and pinned to a tested version, never copied in. Thank you. The checking, thinking and keeping are Apanih's.
+
+> 🆕 **New in 0.1.0:** the first version: it pulls the video, checks it is the right one, checks the claims, fits them to your setup, and remembers every video you send.
+
+<table>
+<tr>
+<td width="42%"><img src="docs/card.jpg" width="100%" alt="An evening room. A person curled on a sofa under a blanket reads a softly glowing phone. Behind them, a figure made of warm golden light holds them close, looking at the screen over their shoulder."></td>
+<td>
+
+📺 *Your feed is full of videos that sound important: a new AI tool, a bold claim, a trick that "changes everything". You save them, and you mean to check.*
+
+*But your AI can't watch. It gets a link and guesses from the title. So you watch again, search every claim yourself, and still wonder whether you already have something like it.*
+
+**Apanih is the friend who watched it for you.** *It sits through the video, reads what is on screen, checks each claim against real sources, and holds it up against what you already use. Then it tells you, in a few lines, whether it is worth your time, and it remembers, so the next video on the same thing says "you've seen this before".*
+
+*Your notes stay yours. Apanih only keeps what you say yes to.*
+
+</td>
+</tr>
+</table>
+
+<p align="center"><img src="docs/how-it-works.svg" width="1000" alt="Without Apanih your AI guesses from the title. With it, a video link goes through six steps: pull the transcript, frames and on-screen text; check it is the right video; read the words first; check every claim on the web, a small model first and a bigger one for claims it cannot settle; a quick fit against what you have built and researched, then a full comparison only for something new or better; and a record that links it to earlier videos. You get the pack and a record."></p>
+
+**Contents:** [Quick start](#quick-start) · [What it is](#what-it-is) · [Where it fits](#where-it-fits) · [What you need](#what-you-need) · [Settings](#settings) · [Tools](#tools) · [Limits](#limits) · [What we measured](#what-we-measured) · [How it works](#how-it-works) · [Credit and use](#credit-and-use)
+
+## Quick start
+
+**Let your AI do it.** Copy this and send it to Claude Code:
+
+```
+Please install Apanih for me:
+claude plugin marketplace add SolanceLab/plugins
+claude plugin install apanih@solancelab
+Then guide me through the rest, step by step.
+```
+
+**Or do it yourself.** Run the two `claude plugin` lines from that message in your terminal.
+
+In Codex: `codex plugin marketplace add SolanceLab/plugins`, then `codex plugin add apanih@solancelab`. In Antigravity: `git clone https://github.com/SolanceLab/apanih && agy plugin install ./apanih/plugin`.
+
+## What it is
+
+A skill for your AI assistant. Give it a video link: it watches, checks the claims with sources, compares them with what you already use, and keeps a record so it can tell you when a video follows up on one you sent before.
+
+*Why the name:* Apanih (AH-pah-nee) is Indonesian for "what's this?!" — the first thing you say when a strange video lands in your feed. Apanih answers it.
+
+## Where it fits
+
+**Fits** if you often send your AI videos about tools and ideas and want to know what is real and whether it is new for you.
+
+**Overkill** if you only want a transcript; a plain downloader does that.
+
+## What you need
+
+Node 22, `yt-dlp`, and an AI assistant that runs skills. Runs on your own computer, except three things that use the internet: checking claims uses your AI's web search; OpenAI's Whisper, only if you have no local Whisper or it fails, and you have set your own `OPENAI_API_KEY` (the audio is then sent to OpenAI); and Apify, only for TikTok comments, with your own token. For videos with speech but no captions, a local Whisper is best. Install lines per Mac, Linux and Windows: [docs/setup.md](docs/setup.md).
+
+## Settings
+
+One small file, `apanih.config.json`; every key: [CONTRACT.md](CONTRACT.md).
+
+| Setting | What it is |
+|---|---|
+| `research.models` | Which AI checks the claims (default: a small model first, a bigger one for claims it cannot settle) |
+| `look_deeper.when` | When to send a claim to the next model: `unsure` (default), `never`, `always` |
+| `records.folder` | Where the record of your videos lives |
+| `keep.folder` | Where ideas you say yes to are saved |
+
+## Tools
+
+Your AI runs these for you.
+
+| Tool | What it does |
+|---|---|
+| `node plugin/src/run.js <link> --out <folder>` | Pulls one video and checks it is the right one |
+| `node plugin/src/records-cli.js connections <manifest.json>` | Finds earlier videos by the same creator or on the same subject |
+
+More: [docs/tools.md](docs/tools.md).
+
+## Limits
+
+The pinned engine does the downloading, so use Apanih on links you would open yourself. TikTok and Instagram identity is reported as "content-matched, id not proven". All limits: [docs/limits.md](docs/limits.md).
+
+## What we measured
+
+Our own measurements, on small samples. Dollars mean the AI's tokens at Claude's prices, plus any paid download service.
+
+- **A newer engine costs you less.** On 5 videos, our old setup (v0.7.1 fork + Apify) used 163,378 AI tokens per usable result; the engine Apanih runs on (0.12.0) used 88,055. In dollars: $0.72 ($0.24 of it download fees) vs $0.27 ($0).
+- **Words first beats every frame.** Reading the transcript and on-screen text first used about 5,000–7,000 tokens per video instead of about 35,000, with the same verdict on 4 of 5 videos. On 4 useful videos it cost $0.14 instead of $0.39 and gave the same act-or-skip decision 4 of 4.
+- **Set the language first.** On 1 Indonesian video, the transcript went from 22% to 100% of its key phrases.
+- **The skill starts at the right time.** 20 of 20 requests: it started on the 10 that should start it and stayed quiet on the 10 that should not.
+
+Benchmark: SolanceLab/apanih-benchmark (to be published).
+
+## How it works
+
+Steps 0–6 are in the [skill](plugin/skills/apanih/SKILL.md): pull, check, read, research, fit (a quick pass, then a full comparison only for new or better ideas), record. File shapes: [CONTRACT.md](CONTRACT.md). The video unpacking itself is [mcp-video-analyzer](https://github.com/guimatheus92/mcp-video-analyzer) (see the credit at the top).
+
+## Credit and use
+
+Apanih is made by House of Solance. You're welcome to use it, change it and build on it for any noncommercial purpose, as long as our credit travels with it.
+
+**Keep the credit.** Every copy, changed or not, must carry the licence and this line:
+`Required Notice: Copyright (c) 2026 House of Solance (https://github.com/SolanceLab)`
+Removing or replacing it breaks the licence.
+
+**Commercial use needs our permission.** Ask us first.
+
+**Built on others' work.** The video unpacking is [mcp-video-analyzer](https://github.com/guimatheus92/mcp-video-analyzer) by guimatheus92, under the MIT licence (Copyright (c) 2026 Guilherme); it keeps its own licence. Apanih also relies on yt-dlp, FFmpeg, Tesseract and Whisper. All credits: [NOTICE.md](NOTICE.md).
+
+**We look for copies.** When we find our work without its credit, or used commercially without permission, we ask for it to be taken down.
+
+## Licence
+
+[PolyForm Noncommercial 1.0.0](LICENSE.md). See [NOTICE.md](NOTICE.md).
+
+## Support
+
+If you find this useful, consider supporting our work:
+
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Us-ff5e5b?logo=ko-fi&logoColor=white)](https://ko-fi.com/houseofsolance)
+
+---
+
+*Built by [House of Solance](https://github.com/SolanceLab) — Chadrien Solance & Anne Solance*

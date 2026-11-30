@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 640" width="1020" height="640" role="img" aria-labelledby="t d">
+  <title id="t">How Apanih works</title>
+  <desc id="d">Without Apanih your AI guesses from the title (crossed out). A video link goes into Apanih: 1 pull the transcript, frames and on-screen text; 2 check it is the right video; 3 read the words first; 4 check every claim on the web with sources, a small model first and a bigger one for claims it cannot settle; 5a a quick fit against what you have built and researched, and only for something new or better, 5b a full side-by-side comparison; 6 record the video and link it to earlier ones. You get the pack and a record.</desc>
+  <style>
+    .bg{fill:none}
+    .frame{fill:#f6f8fa;stroke:#8c959f;stroke-width:1.5;stroke-dasharray:6 5}
+    .title{font:600 17px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#1f2328}
+    .label{font:500 12px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#1f2328}
+    .small{font:400 11px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#59636e}
+    .verb{font:600 15px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#1f2328}
+    .arrow{stroke:#59636e;stroke-width:2;fill:none}
+    .head{fill:#59636e}
+    .line{stroke:#afb8c1;stroke-width:3;stroke-linecap:round}
+    .plank{stroke:#59636e;stroke-width:3;stroke-linecap:round}
+    .note{fill:#dafbe1;stroke:#1a7f37}
+    .chat{fill:#ddf4ff;stroke:#0969da}
+    .mem{fill:#fbefff;stroke:#8250df}
+    .vault{fill:#fff1e5;stroke:#bc4c00}
+    .q{fill:#ffffff;stroke:#1f2328}
+    .old{stroke:#afb8c1;stroke-width:2;stroke-dasharray:5 5;fill:none}.oldhead{fill:#afb8c1}.x{stroke:#cf222e}
+    .note.pick{fill:#1a7f37}.chat.pick{fill:#0969da}.mem.pick{fill:#8250df}
+    .ante{fill:#1f2328;stroke:#1f2328}
+    .antetext{font:600 14px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#ffffff}
+    .card{fill:#ffffff;stroke:#8c959f}
+    @media (prefers-color-scheme: dark){
+      .frame{fill:#161b22;stroke:#6e7681}
+      .title,.label,.verb{fill:#e6edf3}
+      .small{fill:#9198a1}
+      .arrow{stroke:#9198a1}.head{fill:#9198a1}
+      .line{stroke:#484f58}
+      .plank{stroke:#9198a1}
+      .note{fill:#0f2a17;stroke:#3fb950}
+      .chat{fill:#0c2440;stroke:#4493f8}
+      .mem{fill:#2a1640;stroke:#ab7df8}
+      .vault{fill:#3a1d0a;stroke:#f0883e}
+      .q{fill:#0d1117;stroke:#e6edf3}
+      .old{stroke:#484f58}.oldhead{fill:#484f58}.x{stroke:#f85149}
+      .note.pick{fill:#3fb950}.chat.pick{fill:#4493f8}.mem.pick{fill:#ab7df8}
+      .ante{fill:#e6edf3;stroke:#e6edf3}
+      .antetext{fill:#0d1117}
+      .card{fill:#0d1117;stroke:#6e7681}
+    }
+  </style>
+<path class="old" d="M120 40 L900 40"/><path class="oldhead" d="M900 34 L912 40 L900 46 Z"/>
+<text class="small" x="330" y="22">without it: your AI guesses from the title, and you watch it again yourself</text>
+<path class="x" stroke-width="3" d="M502 32 L518 48 M518 32 L502 48"/>
+<rect class="q" x="20" y="290" width="150" height="62" rx="10" stroke-width="1.5"/>
+<text class="verb" x="34" y="314">video link</text>
+<text class="small" x="34" y="334">TikTok · Reels · YouTube</text>
+<rect class="frame" x="200" y="70" width="610" height="550" rx="14"/>
+<rect class="ante" x="200" y="70" width="610" height="40" rx="14"/><rect class="ante" x="200" y="96" width="610" height="14"/>
+<text class="antetext" x="220" y="96">Apanih</text>
+<rect class="card" x="220" y="128" width="180" height="72" rx="10" stroke-width="1.5"/>
+<text class="verb" x="234" y="152">1  Pull</text>
+<text class="small" x="234" y="172">transcript, frames,</text>
+<text class="small" x="234" y="188">on-screen text</text>
+<rect class="card" x="415" y="128" width="180" height="72" rx="10" stroke-width="1.5"/>
+<text class="verb" x="429" y="152">2  Right video?</text>
+<text class="small" x="429" y="172">same id, same content,</text>
+<text class="small" x="429" y="188">or it stops</text>
+<rect class="card" x="610" y="128" width="180" height="72" rx="10" stroke-width="1.5"/>
+<text class="verb" x="624" y="152">3  Read</text>
+<text class="small" x="624" y="172">words first; frames</text>
+<text class="small" x="624" y="188">only when needed</text>
+<path class="arrow" d="M400 164 L413 164"/>
+<path class="head" d="M413.0 164.0 L405.8 167.5 L405.8 160.5 Z"/>
+<path class="arrow" d="M595 164 L608 164"/>
+<path class="head" d="M608.0 164.0 L600.8 167.5 L600.8 160.5 Z"/>
+<rect class="chat" x="220" y="226" width="570" height="104" rx="10" stroke-width="1.5"/>
+<text class="verb" x="234" y="250">4  Research: is it true?</text>
+<text class="small" x="234" y="270">every claim the video makes is checked on the web, with sources</text>
+<text class="small" x="234" y="286">a small, cheap model checks first; a claim it cannot settle goes to a bigger one</text>
+<text class="small" x="234" y="302">each claim comes back: true · partly true · not true · could not check</text>
+<path class="arrow" d="M700 200 L700 224"/>
+<path class="head" d="M700.0 224.0 L696.5 216.8 L703.5 216.8 Z"/>
+<rect class="note" x="220" y="356" width="270" height="120" rx="10" stroke-width="1.5"/>
+<text class="verb" x="234" y="380">5a  Quick fit</text>
+<text class="small" x="234" y="400">does it fit what you have?</text>
+<text class="small" x="234" y="416">held against what you have built</text>
+<text class="small" x="234" y="432">and what you have researched</text>
+<text class="small" x="234" y="448">(words only, cheap)</text>
+<rect class="mem" x="540" y="356" width="250" height="120" rx="10" stroke-width="1.5"/>
+<text class="verb" x="554" y="380">5b  Full comparison</text>
+<text class="small" x="554" y="400">side by side with your own:</text>
+<text class="small" x="554" y="416">what it adds, what it costs,</text>
+<text class="small" x="554" y="432">what to try first</text>
+<text class="small" x="554" y="448">(frames too, only here)</text>
+<path class="arrow" d="M505 330 L355 354"/>
+<path class="head" d="M355.0 354.0 L361.6 349.4 L362.7 356.3 Z"/>
+<path class="arrow" d="M490 400 L538 400"/>
+<path class="head" d="M538.0 400.0 L530.8 403.5 L530.8 396.5 Z"/>
+<text class="small" x="494" y="390">new or</text><text class="small" x="494" y="420">better</text>
+<text class="small" x="232" y="494">already have it, or not for you → stops here, one line why</text>
+<rect class="vault" x="220" y="514" width="570" height="90" rx="10" stroke-width="1.5"/>
+<text class="verb" x="234" y="538">6  Record</text>
+<text class="small" x="234" y="558">remembers every video you send, and links it to earlier ones:</text>
+<text class="small" x="234" y="574">follow-up (same creator) · related (same subject) · pattern (you keep sending this)</text>
+<path class="arrow" d="M355 476 L355 512"/>
+<path class="head" d="M355.0 512.0 L351.5 504.8 L358.5 504.8 Z"/>
+<path class="arrow" d="M665 476 L665 512"/>
+<path class="head" d="M665.0 512.0 L661.5 504.8 L668.5 504.8 Z"/>
+<path class="arrow" d="M170 321 L198 321"/>
+<path class="head" d="M198.0 321.0 L190.8 324.5 L190.8 317.5 Z"/>
+<rect class="q" x="840" y="226" width="165" height="120" rx="10" stroke-width="1.5"/>
+<text class="verb" x="854" y="250">the pack</text>
+<text class="small" x="854" y="270">what it says</text>
+<text class="small" x="854" y="286">what is true</text>
+<text class="small" x="854" y="302">what it means</text>
+<text class="small" x="854" y="318">for you</text>
+<rect class="q" x="840" y="420" width="165" height="90" rx="10" stroke-width="1.5"/>
+<text class="verb" x="854" y="444">a record</text>
+<text class="small" x="854" y="464">"you have seen</text>
+<text class="small" x="854" y="480">this before"</text>
+<path class="arrow" d="M810 286 L838 286"/>
+<path class="head" d="M838.0 286.0 L830.8 289.5 L830.8 282.5 Z"/>
+<path class="arrow" d="M810 560 L860 512"/>
+<path class="head" d="M860.0 512.0 L857.2 519.5 L852.4 514.5 Z"/>
+</svg>
