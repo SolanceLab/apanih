@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1
+
+- **Update notice.** On a new session Apanih says when a newer version is out. It asks GitHub once a day for the version number only and sends nothing about you. Turn it off in the plugin settings or with `PLUGIN_UPDATE_CHECK=0`.
+
 ## 0.1.0 (unreleased)
 
 First version, built in pieces:

@@ -25,7 +25,7 @@ Stumbled upon an informative video you want to bring to your AI? Paste a video l
 
 **Built on [mcp-video-analyzer](https://github.com/guimatheus92/mcp-video-analyzer) by guimatheus92 (MIT).** The video unpacking (download, transcript, frames, on-screen text) is his engine, installed and pinned to a tested version, never copied in. Thank you. The checking, thinking and keeping are Apanih's.
 
-> 🆕 **New in 0.1.0:** the first version: it pulls the video, checks it is the right one, checks the claims, fits them to your setup, and remembers every video you send.
+> 🆕 **New in 0.1.1:** you now hear when a newer Apanih is out.
 
 <table>
 <tr>
@@ -46,7 +46,7 @@ Stumbled upon an informative video you want to bring to your AI? Paste a video l
 
 <p align="center"><img src="docs/how-it-works.svg" width="1000" alt="Without Apanih your AI guesses from the title. With it, a video link goes through six steps: pull the transcript, frames and on-screen text; check it is the right video; read the words first; check every claim on the web, a small model first and a bigger one for claims it cannot settle; a quick fit against what you have built and researched, then a full comparison only for something new or better; and a record that links it to earlier videos. You get the pack and a record."></p>
 
-**Contents:** [Quick start](#quick-start) · [What it is](#what-it-is) · [Where it fits](#where-it-fits) · [What you need](#what-you-need) · [Settings](#settings) · [Tools](#tools) · [Limits](#limits) · [What we measured](#what-we-measured) · [How it works](#how-it-works) · [Credit and use](#credit-and-use)
+**Contents:** [Quick start](#quick-start) · [What it is](#what-it-is) · [Where it fits](#where-it-fits) · [What you need](#what-you-need) · [Settings](#settings) · [Tools](#tools) · [Updates](#updates) · [Limits](#limits) · [What we measured](#what-we-measured) · [How it works](#how-it-works) · [Credit and use](#credit-and-use)
 
 ## Quick start
 
@@ -100,6 +100,16 @@ Your AI runs these for you.
 | `node plugin/src/records-cli.js connections <manifest.json>` | Finds earlier videos by the same creator or on the same subject |
 
 More: [docs/tools.md](docs/tools.md).
+
+## Updates
+
+Third-party marketplaces do not auto-update by default. To turn it on once:
+`/plugin` > Marketplaces > `solancelab` > Enable auto-update.
+To update by hand: `claude plugin update apanih@solancelab`, then restart.
+
+On each new session this plugin makes one GET of the public plugin file
+(`https://raw.githubusercontent.com/SolanceLab/apanih/main/plugin/.claude-plugin/plugin.json`, the plugin's raw plugin.json) to compare versions, at most once a day (once an hour while the fetch is failing). It sends nothing about you.
+To switch the check off: `/plugin configure apanih@solancelab` or `/config` (untick "Update check"), or set `PLUGIN_UPDATE_CHECK=0`.
 
 ## Limits
 

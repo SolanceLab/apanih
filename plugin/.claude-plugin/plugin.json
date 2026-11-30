@@ -1,7 +1,8 @@
 {
   "name": "apanih",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Paste a video link; get what it says, what is true, and what it means for you. Extraction by mcp-video-analyzer (guimatheus92, MIT), pinned.",
   "author": { "name": "House of Solance", "url": "https://github.com/SolanceLab" },
-  "license": "PolyForm-Noncommercial-1.0.0"
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "userConfig": {"update_check": {"type": "boolean", "title": "Update check", "description": "Once a day, asks GitHub for this plugin's version number (never code) at session start.", "default": true}}
 }
