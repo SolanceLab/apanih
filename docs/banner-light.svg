@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 280" width="1280" height="280" role="img" aria-label="Apanih: what's this? what's true?">
+  <rect width="1280" height="280" rx="18" fill="#fbf7ef"/>
+  <rect x="10" y="10" width="1260" height="260" rx="12" fill="none" stroke="#b5893a" stroke-opacity="0.45" stroke-width="1.5"/>
+  <g transform="translate(150,44)" fill="none" stroke="#1c2742" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="0" y="0" width="108" height="192" rx="18"/>
+    <rect x="11" y="24" width="86" height="144" rx="5" fill="#f6ead0" fill-opacity="0.55" stroke-width="3"/>
+    <path d="M42 12 L66 12" stroke-width="4"/>
+    <path d="M40 180 L68 180" stroke-width="4"/>
+    <path d="M38 78 Q38 58 54 58 Q70 58 70 74 Q70 86 54 92 L54 108" stroke="#b5893a" stroke-width="7"/>
+    <circle cx="54" cy="126" r="4.5" fill="#b5893a" stroke="#b5893a"/>
+  </g>
+  <text x="340" y="150" font-family="Georgia, 'Times New Roman', serif" font-size="84" fill="#1c2742" letter-spacing="1">Apanih</text>
+  <line x1="880" y1="70" x2="880" y2="210" stroke="#b5893a" stroke-width="2"/>
+  <text x="912" y="128" font-family="Georgia, 'Times New Roman', serif" font-size="32" font-style="italic" fill="#56607c">What's this?</text>
+  <text x="912" y="172" font-family="Georgia, 'Times New Roman', serif" font-size="32" font-style="italic" fill="#56607c">What's true?</text>
+  <text x="342" y="196" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#b5893a" letter-spacing="4">WATCH · CHECK · FIT · KEEP</text>
+</svg>
