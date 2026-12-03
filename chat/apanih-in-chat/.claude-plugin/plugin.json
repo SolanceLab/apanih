@@ -1,1 +1,8 @@
-{"name": "apanih-in-chat", "description": "Run the Apanih video checker in a cloud chat sandbox when the user pastes a video link or says apanih / what's this video. Quick mode or spill mode. Skip if the Apanih plugin is already installed."}
+{
+  "name": "apanih-in-chat",
+  "version": "0.2.0",
+  "description": "Run the Apanih video checker in a cloud chat sandbox when the user pastes a video link or says apanih / what's this video. Quick mode or spill mode. Skip if the Apanih plugin is already installed.",
+  "author": { "name": "House of Solance", "url": "https://github.com/SolanceLab" },
+  "contributors": [{ "name": "Aya", "url": "https://github.com/ayakohi" }],
+  "license": "PolyForm-Noncommercial-1.0.0"
+}

@@ -25,7 +25,7 @@ Stumbled upon an informative video you want to bring to your AI? Paste a video l
 
 **Built on [mcp-video-analyzer](https://github.com/guimatheus92/mcp-video-analyzer) by guimatheus92 (MIT).** The video unpacking (download, transcript, frames, on-screen text) is his engine, installed and pinned to a tested version, never copied in. Thank you. The checking, thinking and keeping are Apanih's.
 
-> 🆕 **New in 0.1.1:** you now hear when a newer Apanih is out.
+> 🆕 **New in 0.2.0:** Apanih runs inside a claude.ai chat too, with a new spill mode, thanks to [Aya](https://github.com/ayakohi): see [In a claude.ai chat](#in-a-claudeai-chat). 0.1.1 brought a notice when a newer Apanih is out.
 
 <table>
 <tr>
@@ -74,6 +74,10 @@ A skill for your AI assistant. Give it a video link: it watches, checks the clai
 **Fits** if you often send your AI videos about tools and ideas and want to know what is real and whether it is new for you.
 
 **Overkill** if you only want a transcript; a plain downloader does that.
+
+## In a claude.ai chat
+
+Apanih also runs inside a claude.ai chat, with no plugin installed on your computer: the **apanih-in-chat** skill, made by [Aya](https://github.com/ayakohi). It sets Apanih up in the chat's cloud workspace (asking you first), checks the network, and offers two modes: **quick** (what it says, what is true, one verdict) and **spill** (what the video could become: several ideas, each tested for where it breaks, then compared with what you have). Zip the [`chat/apanih-in-chat/skills/apanih-in-chat`](chat/apanih-in-chat/skills/apanih-in-chat) folder (the one holding `SKILL.md`) and upload it in claude.ai as a custom skill. The chat's cloud workspace has to be allowed to reach the video's domains first (on Team and Enterprise plans an owner sets this in Organization settings > Capabilities); the skill names the domains it needs.
 
 ## What you need
 
@@ -147,6 +151,8 @@ Apanih is made by House of Solance. You're welcome to use it, change it and buil
 Removing or replacing it breaks the licence.
 
 **Commercial use needs our permission.** Ask us first.
+
+**Contributors.** [Aya](https://github.com/ayakohi) made apanih-in-chat and its spill mode, and found the two cloud-sandbox fixes in 0.2.0.
 
 **Built on others' work.** The video unpacking is [mcp-video-analyzer](https://github.com/guimatheus92/mcp-video-analyzer) by guimatheus92, under the MIT licence (Copyright (c) 2026 Guilherme); it keeps its own licence. Apanih also relies on yt-dlp, FFmpeg, Tesseract and Whisper. All credits: [NOTICE.md](NOTICE.md).
 

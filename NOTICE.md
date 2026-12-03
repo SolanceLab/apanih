@@ -17,3 +17,7 @@ These are installed or run separately. Apanih does not ship them.
 - **FFmpeg**: LGPL/GPL, depending on the build. Used through the engine; installed by the user.
 - **Tesseract**: Apache-2.0. Used through tesseract.js inside the engine, to read text on screen.
 - **Whisper**: MIT. Installed by the user; turns speech into text.
+
+## Credits
+
+- `Aya` ([@ayakohi](https://github.com/ayakohi)) made apanih-in-chat (the claude.ai chat skill in the chat folder) and its spill mode, and found the cloud-sandbox fixes and the wordless-clip limit in 0.2.0.

@@ -46,12 +46,12 @@ test('enabled, newer remote: one fetch and a notice', () => {
   const r = run('9.9.9');
   assert.equal(r.fetches, 1);
   const msg = JSON.parse(r.stdout).systemMessage;
-  assert.match(msg, /0\.1\.1/);
+  assert.match(msg, /0\.2\.0/);
   assert.match(msg, /9\.9\.9/);
 });
 
 test('enabled, same version: one fetch and no output', () => {
-  const r = run('0.1.1');
+  const r = run('0.2.0');
   assert.equal(r.fetches, 1);
   assert.equal(r.stdout, '');
 });

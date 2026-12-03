@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.0
+
+- **Apanih in a claude.ai chat.** A new skill, apanih-in-chat (in `chat/`), runs Apanih inside a claude.ai chat's cloud workspace: it checks the network first, asks before installing, and works around the blocked on-screen-text language files. It adds **spill mode**: several different ideas for what a video could become, each tested for where it breaks and what it costs, a second model's check when one is reachable (or a plain "single-model" line), and comparison with your tools last. Made by Aya ([@ayakohi](https://github.com/ayakohi)).
+- **Known limit, written down.** Short wordless clips whose caption is mostly hashtags fail the same-video check by design; see [docs/limits.md](docs/limits.md). Found by Aya.
+
 ## 0.1.1
 
 - **Update notice.** On a new session Apanih says when a newer version is out. It asks GitHub once a day for the version number only and sends nothing about you. Turn it off in the plugin settings or with `PLUGIN_UPDATE_CHECK=0`.
